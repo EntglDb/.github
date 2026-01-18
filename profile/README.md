@@ -77,6 +77,18 @@ We're building the future of distributed databases. Interested in contributing o
 - 💡 Suggest features
 - 🤝 Contribute code
 
+## 🤝 Join the Mesh Development
+
+We are actively expanding EntglDb beyond. We are looking for **Core Maintainers** for the following tracks:
+
+| Track | Tech Stack | Status | Goal |
+| :--- | :--- | :--- | :--- |
+| **Node.js** | TypeScript, C++ Addons | 🚧 Starting | Enable Mesh for Electron/Node apps |
+| **Mobile** | Kotlin (Android), Swift (iOS) | 📅 Planned | Native edge sync for mobile |
+| **Core** | Rust / Go | 🔮 Future | High-perf portable core library |
+
+If you love **Distributed Systems**, **Gossip Protocols**, or **CRDTs**, please open an issue labeled `collaboration` or join our [Discussions].
+
 ---
 
 **EntglDb** - *Empowering Local-First, Distributed Applications*
